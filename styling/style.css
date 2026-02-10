@@ -26,7 +26,7 @@ body {
   --font-normal-bold: 100;
   --font-normal-bolder: 500;
   --primary-color: #663367;
-  --accent-green: #00bfa5;
+  --accent-green: #38bfc3;
   --footer-bg: #2c1a4d;
   --text-bg-blac: #ffffff;
   --text-bg-white: #000000;
@@ -54,6 +54,7 @@ header {
   font-weight: var(--font-bold);
   text-align: center;
   background-color: var(--text-bg-blac);
+  z-index: 200;
 }
 
 /* Styling the logo */
@@ -150,16 +151,55 @@ margin-bottom: 30px;
 }
  /*--===================START OF SECTIONS===========================-*/
 section {
-  min-height:70vh;
-/* background-color: red; */
+  width: 100%;
 }
 /* SECTION  1 */
  .section-1 {
   min-height:70vh;
   background-color: var(--text-bg-blac);
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+  gap: 8px;
+  padding: 45px 8px;
+}
+
+/* Left section content */
+.left-div-content {
+  margin-left: 40px;
+  margin-right: 20px;
+}
+.left-div-content h2{
+  color: var(--primary-color);
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.left-div-content h3{
+  color: var(--accent-green);
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.left-div-content p{
+  font-size: 16px;
+  font-weight: 10;
+  letter-spacing: 1px;
+  color:rgb(52, 50, 50);
+  margin-top: 18px;
+}
+.left-div-content button{
+margin-top: 18px;
+background-color: var(--btn-yllw);
+}
+
+.right-div-content   {
+  align-items: center;
+}
+
+.right-div-content img  {
+  width: 80%;
 }
 
 
-/* SECTION  1 */
+/*=================SECTION  2====================== */
 /* SECTION  1 */
 
